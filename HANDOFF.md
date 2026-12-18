@@ -24,7 +24,7 @@ Built and maintained by Dawg Haus Creative. Current as of December 13, 2026.
 
 ## 1. What the system is
 
-HydroScience brands put a "3rd-Party Lab Tested" badge on their websites, usually on product pages under the Add to Cart button. The badge shows the HydroScience "3rd Party Verified" logo, the product's lot number, and how many quality screens it passed.
+HydroScience brands put a "3rd Party Verified™" badge on their websites, usually on product pages under the Add to Cart button. The badge shows the HydroScience "3rd Party Verified" logo, the product's lot number, and how many quality screens it passed.
 
 When a shopper clicks the badge, a popup opens with the product's Certificate of Analysis (COA): the quality scorecard, potency against label claim for each active ingredient, and the full COA PDF.
 
@@ -61,17 +61,17 @@ What this means in practice:
 
 **The badge** comes in three styles:
 
-- **Seal:** logo, "3rd-Party Lab Tested", "Certificate of Analysis", and a line like "Lot A00000 · 4 of 4 screens passed". Light or dark.
-- **Pill:** a small "Lab Tested | View COA" button for footers, announcement bars, or next to a price. Light or dark.
+- **Seal:** logo, "3rd Party Verified™", "Certificate of Analysis", and a line like "Lot A00000 · 4 of 4 screens passed". Light or dark.
+- **Pill:** a small "3rd Party Verified | View CoA" button for footers, announcement bars, or next to a price. Light or dark.
 - **Floating:** the pill pinned to the bottom-left or bottom-right corner of every page.
 
 **The popup** shows:
 
 - Brand, product, lot, certified date, and expiration date.
 - The quality screens, each with a check mark and its result. A screen that didn't pass shows in orange with an X.
-- Potency vs. label claim: a bar per active ingredient with its percentage, the label amount, and the tested amount. The badge calculates the percentages from the sheet. An ingredient under 100% shows in orange. When every ingredient is at or above 100%, it adds "Every active ingredient tested at or above the amount on the label."
+- Potency vs. label claim: a bar per active ingredient with its percentage, the label amount, and the tested amount. The badge calculates the percentages from the sheet. An ingredient under 100% shows in orange. When every ingredient is at or above 100%, it adds "Every active ingredient meets or exceeds its label claim."
 - The full COA PDF on desktop, with an "Open PDF" button. Phones can't display a PDF inside a page, so phone visitors get a "View full certificate" button that opens it.
-- A footer, "Independently tested and verified by HydroScience Custom Formulations", where the name links to https://hydroscience.health/certifications/.
+- A footer, "Independently tested. Verified by HydroScience™ Certifications.", where the name links to https://hydroscience.health/certifications/.
 
 ## 5. The badge sheet
 
@@ -268,6 +268,7 @@ Things to keep:
 
 ## 15. Rules for Claude
 
+- **Wording: the seal and popup say "3rd Party Verified™", never "guaranteed" or "guarantee"** (Matt, Dec 17, 2026; brand book). Also avoid "certified safe", "pure", "clean", "toxin-free" and FDA-approved claims in anything a visitor sees.
 - **Only enter values printed on the COA.** Never estimate, round, or fill in a missing value.
 - **Stop if the COA is incomplete.** If a field is missing, unreadable, or still a template placeholder like `[Enter Lot Number]` or `[MM/DD/YYYY]`, leave the old value and ask a person.
 - **Flag bad results before saving.** If any screen says something other than Passed, or any ingredient tested below its label claim, tell a person before updating the sheet. The badge shows it publicly in orange.

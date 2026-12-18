@@ -1,5 +1,5 @@
 /*! HydroScience COA Badge v1.1
- *  Embeddable "3rd-Party Lab Tested" badge that opens the brand's Certificate of Analysis.
+ *  Embeddable "3rd Party Verified\u2122" badge that opens the brand's Certificate of Analysis.
  *  Drop-in: works in WordPress/Divi, GoHighLevel, Shopify, Wix, Squarespace, plain HTML.
  *  Styles live in Shadow DOM so the host site's theme can't break the badge (and vice versa).
  *
@@ -26,7 +26,7 @@
  *    data-position  left (default) | right      \u2014 float variant only
  *    data-tests     "Purity:Passed, Potency:Passed, \u2026"  (defaults to the six standard screens, all Passed)
  *    data-pages     comma-separated image URLs of the COA pages (best mobile experience)
- *    data-verifier  name shown as the verifying party (default HydroScience Custom Formulations)
+ *    data-verifier  name shown as the verifying party (default HydroScience\u2122 Certifications)
  *    data-verifier-url  link on that name (default https://hydroscience.health/certifications/)
  *
  *  JS API: HSCOA.mount(element, config) \u00b7 HSCOA.open(config) \u00b7 HSCOA.scan()
@@ -85,7 +85,7 @@
       variant: String(c.variant || "seal").toLowerCase(),
       theme: String(c.theme || "light").toLowerCase(),
       position: String(c.position || "left").toLowerCase(),
-      verifier: c.verifier || "HydroScience Custom Formulations",
+      verifier: c.verifier || "HydroScience\u2122 Certifications",
       verifierUrl: c.verifierUrl === "" ? "" : safeUrl(c.verifierUrl || "https://hydroscience.health/certifications/")
     };
   }
@@ -142,13 +142,13 @@
     var label = "View the third-party Certificate of Analysis" + (cfg.product ? " for " + cfg.product : "");
     if (cfg.variant === "pill" || cfg.variant === "float") {
       var pill = '<button class="b pill-v' + dark + '" type="button" aria-haspopup="dialog" aria-label="' + esc(label) + '">' +
-        seal(34) + '<span class="pl">Lab Tested</span><span class="pd"></span><span class="pv">View COA <span aria-hidden="true">\u2192</span></span></button>';
+        seal(34) + '<span class="pl">3rd Party Verified</span><span class="pd"></span><span class="pv">View CoA <span aria-hidden="true">\u2192</span></span></button>';
       return cfg.variant === "float" ? '<div class="fl ' + (cfg.position === "right" ? "right" : "left") + '">' + pill + "</div>" : pill;
     }
     var meta = (cfg.lot ? "Lot <b>" + esc(cfg.lot) + "</b> \u00b7 " : "") + ok + " of " + n + " screens passed";
     return '<button class="b seal-v' + dark + '" type="button" aria-haspopup="dialog" aria-label="' + esc(label) + '">' +
       seal(66) +
-      '<span class="tx"><span class="eb">3rd-Party Lab Tested</span>' +
+      '<span class="tx"><span class="eb">3rd Party Verified\u2122</span>' +
       '<span class="ti">Certificate of Analysis <span class="ar" aria-hidden="true">\u2192</span></span>' +
       '<span class="mt">' + meta + "</span></span></button>";
   }
@@ -269,7 +269,7 @@
       var marker = (100 / max * 100).toFixed(2);
       potency = '<section><div class="sh"><h3>Potency vs. label claim</h3><span class="tally">' +
         cfg.potency.filter(function (p) { return p.pct >= 100; }).length + "/" + cfg.potency.length + " meet claim</span></div>" +
-        (allMeet ? '<p class="note">Every active ingredient tested at or above the amount on the label.</p>' : "") +
+        (allMeet ? '<p class="note">Every active ingredient meets or exceeds its label claim.</p>' : "") +
         '<ul class="bars">' + cfg.potency.map(function (p) {
           return "<li><span class=\"bn\">" + esc(p.name) + '</span><span class="bp">' + p.pct + "%</span>" +
             '<span class="tr"><span class="fi' + (p.pct < 100 ? " lo" : "") + '" style="width:' + Math.min(100, p.pct / max * 100).toFixed(2) + '%"></span>' +
@@ -294,13 +294,13 @@
       '<div class="pn" role="dialog" aria-modal="true" aria-labelledby="hs-t">' +
       '<button class="x" type="button" aria-label="Close certificate" data-x>' + CLOSE + "</button>" +
       '<aside class="sum">' +
-      '<header class="hd">' + seal(62) + '<div><p class="eb">3rd Party Guaranteed</p><h2 id="hs-t">Certificate of Analysis</h2></div></header>' +
+      '<header class="hd">' + seal(62) + '<div><p class="eb">3rd Party Verified\u2122</p><h2 id="hs-t">Certificate of Analysis</h2></div></header>' +
       '<div class="bd">' +
       (facts ? '<dl class="facts">' + facts + "</dl>" : "") +
       '<section><div class="sh"><h3>Quality screens</h3><span class="tally">' + ok + "/" + cfg.tests.length + ' passed</span></div><ul class="tests">' + tests + "</ul></section>" +
       potency +
       "</div>" +
-      '<footer class="vf">' + seal(30) + "<span>Independently tested and verified by " + (cfg.verifierUrl ? '<a href="' + esc(cfg.verifierUrl) + '" target="_blank" rel="noopener">' + esc(cfg.verifier) + "</a>" : "<b>" + esc(cfg.verifier) + "</b>") + "." +
+      '<footer class="vf">' + seal(30) + "<span>Independently tested. Verified by " + (cfg.verifierUrl ? '<a href="' + esc(cfg.verifierUrl) + '" target="_blank" rel="noopener">' + esc(cfg.verifier) + "</a>" : "<b>" + esc(cfg.verifier) + "</b>") + "." +
       (cfg.certified ? " Certified " + esc(cfg.certified) + "." : "") + "</span></footer>" +
       "</aside>" +
       '<section class="vw" aria-label="Full certificate">' +
