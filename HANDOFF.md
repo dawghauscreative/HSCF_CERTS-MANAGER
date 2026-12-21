@@ -105,7 +105,7 @@ Optional columns the script also reads, if someone adds them to the header row:
 
 ## 6. Reading an HSCF COA
 
-HydroScience COAs follow the "HydroScience™ Certifications · Certificate of Analysis, 3rd Party Guarantee" template (updated October 2026). Map it to the sheet like this:
+HydroScience COAs follow the "HydroScience™ Certifications · Certificate of Analysis, 3rd Party Verified™" template (renamed from "3rd Party Guarantee", Dec 2026). Map it to the sheet like this:
 
 | COA section | Sheet column |
 | --- | --- |
