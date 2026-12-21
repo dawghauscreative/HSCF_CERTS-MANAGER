@@ -1,5 +1,5 @@
 /*! HydroScience COA Badge v1.1
- *  Embeddable "3rd-Party Lab Tested" badge that opens the brand's Certificate of Analysis.
+ *  Embeddable "3rd Party Verified\u2122" badge that opens the brand's Certificate of Analysis.
  *  Drop-in: works in WordPress/Divi, GoHighLevel, Shopify, Wix, Squarespace, plain HTML.
  *  Styles live in Shadow DOM so the host site's theme can't break the badge (and vice versa).
  *
@@ -142,13 +142,13 @@
     var label = "View the third-party Certificate of Analysis" + (cfg.product ? " for " + cfg.product : "");
     if (cfg.variant === "pill" || cfg.variant === "float") {
       var pill = '<button class="b pill-v' + dark + '" type="button" aria-haspopup="dialog" aria-label="' + esc(label) + '">' +
-        seal(34) + '<span class="pl">Lab Tested</span><span class="pd"></span><span class="pv">View COA <span aria-hidden="true">\u2192</span></span></button>';
+        seal(34) + '<span class="pl">3rd Party Verified\u2122</span><span class="pd"></span><span class="pv">View CoA <span aria-hidden="true">\u2192</span></span></button>';
       return cfg.variant === "float" ? '<div class="fl ' + (cfg.position === "right" ? "right" : "left") + '">' + pill + "</div>" : pill;
     }
     var meta = (cfg.lot ? "Lot <b>" + esc(cfg.lot) + "</b> \u00b7 " : "") + ok + " of " + n + " screens passed";
     return '<button class="b seal-v' + dark + '" type="button" aria-haspopup="dialog" aria-label="' + esc(label) + '">' +
       seal(66) +
-      '<span class="tx"><span class="eb">3rd-Party Lab Tested</span>' +
+      '<span class="tx"><span class="eb">3rd Party Verified\u2122</span>' +
       '<span class="ti">Certificate of Analysis <span class="ar" aria-hidden="true">\u2192</span></span>' +
       '<span class="mt">' + meta + "</span></span></button>";
   }
@@ -294,7 +294,7 @@
       '<div class="pn" role="dialog" aria-modal="true" aria-labelledby="hs-t">' +
       '<button class="x" type="button" aria-label="Close certificate" data-x>' + CLOSE + "</button>" +
       '<aside class="sum">' +
-      '<header class="hd">' + seal(62) + '<div><p class="eb">3rd Party Guaranteed</p><h2 id="hs-t">Certificate of Analysis</h2></div></header>' +
+      '<header class="hd">' + seal(62) + '<div><p class="eb">3rd Party Verified\u2122</p><h2 id="hs-t">Certificate of Analysis</h2></div></header>' +
       '<div class="bd">' +
       (facts ? '<dl class="facts">' + facts + "</dl>" : "") +
       '<section><div class="sh"><h3>Quality screens</h3><span class="tally">' + ok + "/" + cfg.tests.length + ' passed</span></div><ul class="tests">' + tests + "</ul></section>" +

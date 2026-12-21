@@ -1,6 +1,6 @@
 # HydroScience COA Badge
 
-A "3rd-Party Lab Tested" badge that brands embed on their sites. Clicking it opens the product's Certificate of Analysis with quality screens, potency against label claim, and the full PDF.
+A "3rd Party Verified™" badge that brands embed on their sites. Clicking it opens the product's Certificate of Analysis with quality screens, potency against label claim, and the full PDF.
 
 Badge details live in the **HydroScience COA Badges** Google Sheet. Edit a row there and every site showing that badge updates. Google caches the published sheet for up to 5 minutes.
 

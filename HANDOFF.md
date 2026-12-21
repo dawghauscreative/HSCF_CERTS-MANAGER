@@ -24,7 +24,7 @@ Built and maintained by Dawg Haus Creative. Current as of December 13, 2026.
 
 ## 1. What the system is
 
-HydroScience brands put a "3rd-Party Lab Tested" badge on their websites, usually on product pages under the Add to Cart button. The badge shows the HydroScience "3rd Party Verified" logo, the product's lot number, and how many quality screens it passed.
+HydroScience brands put a "3rd Party Verified™" badge on their websites, usually on product pages under the Add to Cart button. The badge shows the HydroScience "3rd Party Verified" logo, the product's lot number, and how many quality screens it passed.
 
 When a shopper clicks the badge, a popup opens with the product's Certificate of Analysis (COA): the quality scorecard, potency against label claim for each active ingredient, and the full COA PDF.
 
@@ -61,8 +61,8 @@ What this means in practice:
 
 **The badge** comes in three styles:
 
-- **Seal:** logo, "3rd-Party Lab Tested", "Certificate of Analysis", and a line like "Lot A00000 · 4 of 4 screens passed". Light or dark.
-- **Pill:** a small "Lab Tested | View COA" button for footers, announcement bars, or next to a price. Light or dark.
+- **Seal:** logo, "3rd Party Verified™", "Certificate of Analysis", and a line like "Lot A00000 · 4 of 4 screens passed". Light or dark.
+- **Pill:** a small "3rd Party Verified™ | View CoA" button for footers, announcement bars, or next to a price. Light or dark.
 - **Floating:** the pill pinned to the bottom-left or bottom-right corner of every page.
 
 **The popup** shows:
